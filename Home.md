@@ -17,4 +17,4 @@
 
 ### Goals
 
-* Show how I can use AngularJS + MathJax for educational purposes.
+* Show how JavaScript can be used for educational purposes at high school level.
