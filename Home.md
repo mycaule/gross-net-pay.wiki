@@ -1,3 +1,9 @@
+### Technologies
+AngularJS
+MathJax
+Bootstrap
+NodeJS
+
 ### To-Do
 
 * Add Mocha unit tests
