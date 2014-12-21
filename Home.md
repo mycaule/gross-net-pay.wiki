@@ -7,11 +7,10 @@
 ### To-Do
 
 * Add Mocha unit tests
-* Add Travis continuous integration
+* Integrate Protractor tests into Travis CI
 * Add Support for i18n
-* Add basic CSS sheet
 
 ### Roadmap
 
-* Better design
-* Country rules (US, France, etc.)
+* Better design (Bootstrap theme)
+* Country specific rules (US, UK, France, etc.)
