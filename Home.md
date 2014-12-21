@@ -1,8 +1,8 @@
 ### Technologies
-AngularJS
-MathJax
-Bootstrap
-NodeJS
+* AngularJS
+* MathJax
+* Bootstrap
+* NodeJS
 
 ### To-Do
 
