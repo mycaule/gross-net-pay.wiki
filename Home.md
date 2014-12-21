@@ -14,3 +14,7 @@
 
 * Better design (Bootstrap theme)
 * Country specific rules (US, UK, France, *etc.*)
+
+### Goals
+
+* Show how I can use AngularJS + MathJax for educational purposes.
