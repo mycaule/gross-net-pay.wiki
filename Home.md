@@ -13,4 +13,4 @@
 ### Roadmap
 
 * Better design (Bootstrap theme)
-* Country specific rules (US, UK, France, etc.)
+* Country specific rules (US, UK, France, *etc.*)
