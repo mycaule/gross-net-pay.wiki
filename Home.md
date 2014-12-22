@@ -6,9 +6,9 @@
 
 ### To-Do
 
-* Add Mocha unit tests
+* Add Mocha unit tests : see https://code.angularjs.org/1.2.28/docs/guide/controller, Testing Controllers
 * Integrate Protractor tests into Travis CI: use SauceLabs
-* Add Support for i18n
+* Add Support for i18n : see http://angular-translate.github.io/
 
 ### Roadmap
 
