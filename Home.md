@@ -7,7 +7,7 @@
 ### To-Do
 
 * Add Mocha unit tests
-* Integrate Protractor tests into Travis CI
+* Integrate Protractor tests into Travis CI: use SauceLabs
 * Add Support for i18n
 
 ### Roadmap
