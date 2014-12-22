@@ -6,7 +6,7 @@
 
 ### To-Do
 
-* Add Mocha unit tests:
+* Add Jasmine unit tests:
    * see https://code.angularjs.org/1.2.28/docs/guide/controller, Testing Controllers
    * see https://code.angularjs.org/1.2.28/docs/guide/scope, Testing Scopes
 * Integrate Protractor tests into Travis CI: use SauceLabs
