@@ -6,13 +6,13 @@ HTML5 and [JavaScript](https://github.com/joyent/node) :
 
 ### To-Do
 
-* Add Jasmine unit tests:
+* [Jasmine unit tests](http://jasmine.github.io/2.1/introduction.html) :
    * see https://code.angularjs.org/1.2.28/docs/guide/controller, Testing Controllers
    * see https://code.angularjs.org/1.2.28/docs/guide/scope, Testing Scopes
 * Integrate Protractor tests into Travis CI: use SauceLabs
-* Add Support for i18n : see http://doshprompt.github.io/angular-localization-lightning-talk/
+* [Support for i18n](http://doshprompt.github.io/angular-localization-lightning-talk/)
 * Better Design :
-  * http://getbootstrap.com/css/#grid, Bootstrap Grid System
+  * [Bootstrap Grid System](http://getbootstrap.com/css/#grid)
 
 ### Roadmap
 
