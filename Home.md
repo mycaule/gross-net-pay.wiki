@@ -1,8 +1,8 @@
 ### Technologies
-* AngularJS
-* MathJax
-* Bootstrap
-* NodeJS
+HTML5 and [JavaScript](https://github.com/joyent/node) :
+* [AngularJS](https://github.com/angular/angular.js)
+* [Bootstrap](https://github.com/twbs/bootstrap)
+* [MathJax](https://github.com/mathjax/mathjax)
 
 ### To-Do
 
