@@ -10,7 +10,7 @@ HTML5 and [JavaScript](https://github.com/joyent/node) :
    * see https://code.angularjs.org/1.2.28/docs/guide/controller, Testing Controllers
    * see https://code.angularjs.org/1.2.28/docs/guide/scope, Testing Scopes
 * Integrate Protractor tests into Travis CI: use SauceLabs
-* [Support for i18n](http://doshprompt.github.io/angular-localization-lightning-talk/)
+* [Support for i18n](https://github.com/angular-translate/angular-translate)
 * Better Design :
   * [Bootstrap Grid System](http://getbootstrap.com/css/#grid)
 
