@@ -5,9 +5,10 @@ HTML5 and [JavaScript](https://github.com/joyent/node) :
 * [MathJax](https://github.com/mathjax/mathjax)
 
 ### Todo
-* [Accounting.js] (https://openexchangerates.github.io/accounting.js/) for number formatting
+* [Accounting.js](https://openexchangerates.github.io/accounting.js/) for number formatting
 * Country specific rules (US, UK, France, *etc.*)
 * Integrate Protractor tests into Travis CI: use SauceLabs
+* Implement custom form controls, [see end of Angular docs](https://code.angularjs.org/1.2.28/docs/guide/forms)
 
 ### References
 * [Jasmine unit tests](http://jasmine.github.io/2.1/introduction.html) :
